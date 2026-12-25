@@ -1,0 +1,4 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+bad_customer_02,bad_unique,01000,sao paulo,XX
+,bad_unique,01000,sao paulo,SP
+good_customer_05,bad_unique,01000,sao paulo,SP

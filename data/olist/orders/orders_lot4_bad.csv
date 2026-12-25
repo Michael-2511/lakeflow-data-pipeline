@@ -1,0 +1,7 @@
+order_id,customer_id,order_status,order_purchase_timestamp,order_approved_at,order_delivered_carrier_date,order_delivered_customer_date,order_estimated_delivery_date
+,bad_customer_01,delivered,2018-09-01 10:00:00,,,,2018-09-20 00:00:00
+bad_order_02,bad_customer_02,lost_in_space,2018-09-01 10:00:00,,,,2018-09-20 00:00:00
+bad_order_03,bad_customer_03,delivered,,,,,2018-09-20 00:00:00
+bad_order_04,bad_customer_04,delivered,2018-09-01 10:00:00,,,2018-08-01 10:00:00,2018-09-20 00:00:00
+good_order_05,good_customer_05,delivered,2018-09-01 10:00:00,,,2018-09-10 10:00:00,2018-09-20 00:00:00
+e481f51cbdc54678b7cc49136f2d6af7,9ef432eb6251297304e76186b10a928d,delivered,2017-10-02 10:56:33,2017-10-02 11:07:15,2017-10-04 19:55:00,2017-10-10 21:25:13,2017-10-18 00:00:00

@@ -1,0 +1,4 @@
+order_id,payment_sequential,payment_type,payment_installments,payment_value
+bad_order_04,1,credit_card,1,-60.00
+bad_order_02,1,bitcoin,1,60.00
+good_order_05,1,credit_card,1,60.00
